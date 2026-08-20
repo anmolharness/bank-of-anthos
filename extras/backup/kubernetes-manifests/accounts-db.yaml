@@ -81,6 +81,8 @@ spec:
         - mountPath: /var/lib/postgresql/data
           name: postgresdb
           subPath: postgres
+        securityContext:
+          runAsNonRoot: true
       serviceAccountName: default
       volumes:
       - name: postgresdb
